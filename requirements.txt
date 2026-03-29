@@ -1,0 +1,12 @@
+flask>=3.0.0
+flask-sqlalchemy>=3.1.0
+stripe>=8.0.0
+python-dotenv>=1.0.0
+# Google Classroom API
+google-api-python-client>=2.100.0
+google-auth>=2.23.0
+google-auth-httplib2>=0.1.1
+# Certificate image rendering
+Pillow>=10.0.0
+# Optional: SendGrid email transport (comment out if using SMTP)
+# sendgrid>=6.11.0
